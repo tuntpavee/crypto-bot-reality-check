@@ -1,0 +1,67 @@
+name,periods,compounded,beats_both,trades,worst_dd,ret_A,ret_B,ret_C,ret_D,g1_profit,g2_beats3of4,g3_trades100,g4_dd40,passes,ret_K1,ret_K2,ret_K3,ret_K4
+FixedRiskRewardLoss,ABCD,-0.381,2,21,0.7049,-0.59,1.4344,1.1017,-0.7049,False,False,False,False,False,,,,
+NostalgiaForInfinityX8 (joined slices),ABCD,0.2388,1,1229,0.5492,0.0089,-0.166,-0.4537,1.6949,True,False,True,False,False,,,,
+BreakEven,ABCD,0.0,1,0,0.0,0.0,0.0,0.0,0.0,False,False,False,True,False,,,,
+PatternRecognition,ABCD,-0.3106,1,780,0.7322,-0.4008,0.365,1.4363,-0.654,False,False,True,False,False,,,,
+Kronos small 1d thr 0.006,K1K2K3K4,-0.5505,1,772,0.263,,,,,False,False,True,True,False,-0.132,-0.188,-0.227,-0.175
+CustomStoplossWithPSAR,ABCD,-0.8521,1,115,0.8545,-0.7772,0.1311,1.3782,-0.7533,False,False,True,False,False,,,,
+Sma200Trend BTC only (A-D),ABCD,1.7634,0,20,0.3291,0.4197,0.9928,0.1046,-0.1157,True,False,False,True,False,,,,
+BTC hold (A-D),ABCD,-0.0338,0,4,0.6693,-0.3878,1.192,0.806,-0.6013,False,False,False,False,False,,,,
+Sma200Trend BTC only (K1-K4),K1K2K3K4,-0.1408,0,5,0.2079,,,,,False,False,False,True,False,-0.1614,0.0,0.0,0.0245
+Kronos mini 1d thr 0.006,K1K2K3K4,-0.5796,0,839,0.341,,,,,False,False,True,True,False,-0.289,-0.157,-0.156,-0.169
+BTC hold (K1-K4),K1K2K3K4,-0.6196,0,4,0.5027,,,,,False,False,False,False,False,-0.2533,-0.1643,-0.1547,-0.2788
+momentum 1d (10 coins),K1K2K3K4,-0.638,0,1207,0.347,,,,,False,False,True,True,False,-0.329,-0.222,-0.13,-0.203
+Kronos small 1d thr 0.0,K1K2K3K4,-0.6409,0,805,0.306,,,,,False,False,True,True,False,-0.253,-0.204,-0.26,-0.184
+Kronos mini 1d thr 0.0,K1K2K3K4,-0.6529,0,886,0.368,,,,,False,False,True,True,False,-0.311,-0.188,-0.175,-0.248
+Kronos base 1d thr 0.006,K1K2K3K4,-0.6629,0,574,0.343,,,,,False,False,True,True,False,-0.283,-0.232,-0.23,-0.205
+hold 1d (10 coins),K1K2K3K4,-0.684,0,10,0.493,,,,,False,False,False,False,False,-0.362,-0.253,-0.165,-0.206
+Kronos mini 1h thr 0.006,K1K2K3K4,-0.6876,0,1422,0.347,,,,,False,False,True,True,False,-0.268,-0.214,-0.213,-0.31
+hold 1h (10 coins),K1K2K3K4,-0.6915,0,10,0.497,,,,,False,False,False,False,False,-0.361,-0.253,-0.165,-0.226
+Kronos base 1d thr 0.0,K1K2K3K4,-0.6976,0,573,0.359,,,,,False,False,True,True,False,-0.311,-0.236,-0.248,-0.236
+Kronos base 1h thr 0.006,K1K2K3K4,-0.7061,0,1080,0.359,,,,,False,False,True,True,False,-0.331,-0.195,-0.188,-0.328
+Kronos small 1h thr 0.006,K1K2K3K4,-0.7134,0,1059,0.379,,,,,False,False,True,True,False,-0.376,-0.221,-0.218,-0.246
+momentum 1h (10 coins),K1K2K3K4,-0.7905,0,2454,0.529,,,,,False,False,True,False,False,-0.512,-0.225,-0.369,-0.122
+Kronos base 1h thr 0.0,K1K2K3K4,-0.8007,0,1389,0.435,,,,,False,False,True,False,False,-0.379,-0.308,-0.246,-0.385
+Kronos mini 1h thr 0.0,K1K2K3K4,-0.8009,0,1869,0.451,,,,,False,False,True,False,False,-0.331,-0.288,-0.289,-0.412
+ReinforcedAverageStrategy,ABCD,-0.8298,0,1543,0.6422,-0.2792,-0.0898,-0.2748,-0.6422,False,False,True,False,False,,,,
+Kronos small 1h thr 0.0,K1K2K3K4,-0.8408,0,1645,0.468,,,,,False,False,True,False,False,-0.455,-0.323,-0.305,-0.379
+MultiMa,ABCD,-0.9407,0,1530,0.7003,-0.5354,-0.4438,-0.2765,-0.6831,False,False,True,False,False,,,,
+Sma200Trend (100 coins),ABCD,-0.9548,0,262,0.9033,-0.8424,1.0703,-0.1142,-0.8435,False,False,True,False,False,,,,
+MACDStrategy,ABCD,-0.9889,0,2943,0.7757,-0.7615,-0.5012,-0.682,-0.7079,False,False,True,False,False,,,,
+UniversalMACD,ABCD,-0.995,0,3822,0.8315,-0.8186,-0.6022,-0.7745,-0.6915,False,False,True,False,False,,,,
+BbandRsi,ABCD,-0.9963,0,1430,0.8737,-0.8437,-0.3826,-0.7532,-0.8455,False,False,True,False,False,,,,
+SwingHighToSky,ABCD,-0.9966,0,3291,0.8473,-0.8431,-0.4222,-0.7741,-0.8343,False,False,True,False,False,,,,
+ADXMomentum,ABCD,-0.9971,0,16464,0.9489,-0.2426,-0.8785,-0.4507,-0.9434,False,False,True,False,False,,,,
+AverageStrategy,ABCD,-0.9971,0,2590,0.8455,-0.8052,-0.7818,-0.5546,-0.845,False,False,True,False,False,,,,
+Quickie,ABCD,-0.9974,0,3971,0.8693,-0.8556,-0.5128,-0.7719,-0.8386,False,False,True,False,False,,,,
+MACDStrategy_crossed,ABCD,-0.9981,0,4553,0.8657,-0.8606,-0.6711,-0.7846,-0.8063,False,False,True,False,False,,,,
+hlhb,ABCD,-0.9984,0,2920,0.8959,-0.6823,-0.6612,-0.8634,-0.8915,False,False,True,False,False,,,,
+AwesomeMacd,ABCD,-0.9986,0,4153,0.8977,-0.858,-0.603,-0.7643,-0.8956,False,False,True,False,False,,,,
+PowerTower,ABCD,-0.9988,0,4849,0.8612,-0.8593,-0.757,-0.7956,-0.8331,False,False,True,False,False,,,,
+Diamond,ABCD,-0.9991,0,4856,0.894,-0.8419,-0.5599,-0.876,-0.8904,False,False,True,False,False,,,,
+Simple,ABCD,-0.9998,0,9263,0.9376,-0.9088,-0.7768,-0.8459,-0.9326,False,False,True,False,False,,,,
+Strategy005,ABCD,-0.9999,0,5743,0.9476,-0.9086,-0.9445,-0.7554,-0.9335,False,False,True,False,False,,,,
+Strategy002,ABCD,-0.9999,0,6525,0.9227,-0.9048,-0.8319,-0.9206,-0.8851,False,False,True,False,False,,,,
+Supertrend,ABCD,-0.9999,0,5931,0.9833,-0.9806,-0.8268,-0.827,-0.8497,False,False,True,False,False,,,,
+Strategy003,ABCD,-1.0,0,8129,0.9488,-0.9335,-0.911,-0.9479,-0.9381,False,False,True,False,False,,,,
+BinHV27,ABCD,-1.0,0,18817,0.9982,-0.9979,-0.9982,-0.9348,-0.998,False,False,True,False,False,,,,
+ReinforcedQuickie,ABCD,-1.0,0,14228,0.9929,-0.9902,-0.9928,-0.9026,-0.9902,False,False,True,False,False,,,,
+ASDTSRockwellTrading,ABCD,-1.0,0,24638,0.9996,-0.9996,-0.9996,-0.9996,-0.9996,False,False,True,False,False,,,,
+MultiRSI,ABCD,-1.0,0,24863,0.9996,-0.9993,-0.9996,-0.9996,-0.9996,False,False,True,False,False,,,,
+Strategy001_custom_exit,ABCD,-1.0,0,11705,0.9966,-0.9965,-0.962,-0.9029,-0.9678,False,False,True,False,False,,,,
+EMASkipPump,ABCD,-1.0,0,21068,0.9996,-0.9996,-0.9996,-0.9963,-0.9976,False,False,True,False,False,,,,
+FreqaiLgbmSpot,ABCD,-1.0,0,8423,0.9934,-0.993,-0.977,-0.9835,-0.9745,False,False,True,False,False,,,,
+HourBasedStrategy,ABCD,-1.0,0,4710,0.9977,-0.9908,-0.9976,-0.9098,-0.9907,False,False,True,False,False,,,,
+AdxSmas,ABCD,-1.0,0,6639,0.9775,-0.9763,-0.8097,-0.9368,-0.9494,False,False,True,False,False,,,,
+CMCWinner,ABCD,-1.0,0,13988,0.997,-0.9898,-0.997,-0.9956,-0.9957,False,False,True,False,False,,,,
+ClucMay72018,ABCD,-1.0,0,10008,0.9895,-0.8685,-0.9807,-0.9139,-0.9873,False,False,True,False,False,,,,
+mabStra,ABCD,-1.0,0,2157,0.9903,-0.9875,-0.9733,-0.9435,-0.9825,False,False,True,False,False,,,,
+CombinedBinHAndCluc,ABCD,-1.0,0,11237,0.9938,-0.9869,-0.9935,-0.9929,-0.9788,False,False,True,False,False,,,,
+SmoothOperator,ABCD,-1.0,0,13666,0.998,-0.9979,-0.9978,-0.8479,-0.9477,False,False,True,False,False,,,,
+TDSequentialStrategy,ABCD,-1.0,0,5135,0.9981,-0.9979,-0.9604,-0.9608,-0.996,False,False,True,False,False,,,,
+TechnicalExampleStrategy,ABCD,-1.0,0,25599,0.9996,-0.9996,-0.9996,-0.9996,-0.9996,False,False,True,False,False,,,,
+Bandtastic,ABCD,-1.0,0,16966,0.9977,-0.9976,-0.9976,-0.7787,-0.9755,False,False,True,False,False,,,,
+CofiBitStrategy,ABCD,-1.0,0,22157,0.9996,-0.9996,-0.9996,-0.8018,-0.9996,False,False,True,False,False,,,,
+Strategy004,ABCD,-1.0,0,10340,0.9772,-0.9767,-0.9583,-0.9692,-0.9315,False,False,True,False,False,,,,
+TrendRiderStrategy,ABCD,-1.0,0,15697,0.9989,-0.9986,-0.9989,-0.9543,-0.9985,False,False,True,False,False,,,,
+Strategy001,ABCD,-1.0,0,8979,0.9754,-0.9743,-0.8522,-0.959,-0.9112,False,False,True,False,False,,,,

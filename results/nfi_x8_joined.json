@@ -1,0 +1,38 @@
+[
+ {
+  "period": "A",
+  "profit_total": 0.0089,
+  "max_drawdown_closed": 0.1469,
+  "trades": 251,
+  "win_rate": 0.912,
+  "force_exits": 23,
+  "max_rss_gb": 9.57
+ },
+ {
+  "period": "B",
+  "profit_total": -0.166,
+  "max_drawdown_closed": 0.3005,
+  "trades": 268,
+  "win_rate": 0.929,
+  "force_exits": 21,
+  "max_rss_gb": 9.49
+ },
+ {
+  "period": "C",
+  "profit_total": -0.4537,
+  "max_drawdown_closed": 0.5492,
+  "trades": 316,
+  "win_rate": 0.93,
+  "force_exits": 22,
+  "max_rss_gb": 9.18
+ },
+ {
+  "period": "D",
+  "profit_total": 1.6949,
+  "max_drawdown_closed": 0.082,
+  "trades": 394,
+  "win_rate": 0.975,
+  "force_exits": 12,
+  "max_rss_gb": 8.82
+ }
+]

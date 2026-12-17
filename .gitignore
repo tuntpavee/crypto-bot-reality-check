@@ -1,0 +1,14 @@
+work/
+.venv/
+.venv-kronos/
+user_data/
+dl/
+results/phase*/
+dryrun/
+*.sqlite
+*.feather
+*.parquet
+__pycache__/
+.home/
+.env
+*secret*

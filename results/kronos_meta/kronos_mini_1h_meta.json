@@ -1,0 +1,26 @@
+{
+ "model": "mini",
+ "tf": "1h",
+ "pairs": [
+  "ETH/USDT",
+  "BTC/USDT",
+  "SOL/USDT",
+  "DOGE/USDT",
+  "XRP/USDT",
+  "AVAX/USDT",
+  "TRX/USDT",
+  "ADA/USDT",
+  "LINK/USDT",
+  "LTC/USDT"
+ ],
+ "forecasts": 9700,
+ "pred_len": 12,
+ "lookback": 512,
+ "samples": 5,
+ "batch": 40,
+ "sec_per_forecast": 0.1593,
+ "gen_sec_total": 1545,
+ "peak_vram_gb": 2.15,
+ "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+ "torch": "2.14.1+cu130"
+}
